@@ -1,4 +1,4 @@
-// Home in Hands Application Logic
+//  Application Logic
 // Stored in c:/Users/Sesu/Desktop/Real Estate Website/app.js
 
 // --- 1. SEED DATA ---
