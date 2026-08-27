@@ -1,478 +1,872 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Home in Your Hands | Premium Real Estate in Benue State</title>
-  <meta name="description" content="Discover affordable, verified housing, land, and office spaces in Makurdi, Gboko, Otukpo, and across Benue State. Connect safely with local agents.">
-  <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Home in Your Hands | Verified Real Estate in Benue State</title>
+
+    <meta
+        name="description"
+        content="Find verified apartments, houses, land and commercial properties across Benue State."
+    >
+
+    <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
 
-  <!-- Header Navigation -->
-  <header>
-    <div class="container header-container">
-      <a class="logo" href="#" id="nav-logo">
-  Home in <span>Your Hands</span>
-</a>
-      <nav>
-        <ul class="nav-links">
-          <li><a id="link-explore" class="active">Explore</a></li>
-          <li><a id="link-favorites">Favorites</a></li>
-          <li id="nav-dashboard-li" style="display: none;"><a id="link-dashboard">Dashboard</a></li>
-        </ul>
-      </nav>
-      <div class="nav-actions">
-        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle dark mode">
-          <!-- Moon Icon SVG -->
-          <svg id="theme-icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-          <!-- Sun Icon SVG -->
-          <svg id="theme-icon-sun" style="display: none;" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-        </button>
-        
-        <div id="auth-actions">
-          <button class="btn btn-secondary" id="btn-login-trigger">Login</button>
-          <button class="btn btn-primary" id="btn-register-trigger">Register</button>
+    <!-- ================= HEADER ================= -->
+
+    <header class="site-header">
+
+        <div class="container header-container">
+
+            <a href="#" class="logo">
+                Home in <span>Your Hands</span>
+            </a>
+
+            <nav>
+
+                <ul class="nav-links">
+
+                    <li>
+                        <a href="#" class="active">Explore</a>
+                    </li>
+
+                    <li>
+                        <a href="#">Favorites</a>
+                    </li>
+
+                    <li id="nav-dashboard-li" style="display:none;">
+                        <a href="#">Dashboard</a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+            <div class="nav-actions">
+
+                <button
+                    id="theme-toggle"
+                    class="theme-toggle-btn"
+                    aria-label="Toggle Theme">
+
+                    🌙
+
+                </button>
+
+                <div id="auth-actions">
+
+                    <button
+                        id="btn-login-trigger"
+                        class="btn btn-secondary">
+
+                        Login
+
+                    </button>
+
+                    <button
+                        id="btn-register-trigger"
+                        class="btn btn-primary">
+
+                        Register
+
+                    </button>
+
+                </div>
+
+                <div
+                    id="user-actions"
+                    style="display:none;">
+
+                    <span id="nav-user-greeting">
+                        Hello
+                    </span>
+
+                    <button
+                        id="btn-logout"
+                        class="btn btn-secondary">
+
+                        Logout
+
+                    </button>
+
+                </div>
+
+            </div>
+
         </div>
-        
-        <div id="user-actions" style="display: none;">
-          <span id="nav-user-greeting" style="font-weight: 500; margin-right: 8px;">Hello</span>
-          <button class="btn btn-secondary" id="btn-logout">Logout</button>
+
+    </header>
+
+    <!-- ================= MAIN ================= -->
+
+    <main>
+
+        <!-- ================= HERO ================= -->
+
+        <section class="hero">
+
+            <div class="container">
+
+                <h1>
+
+                    Find Verified Homes Across Benue State
+
+                </h1>
+
+                <p>
+
+                    Discover trusted apartments, houses, land and commercial
+                    properties from verified local agents.
+
+                </p>
+
+                <div class="hero-actions">
+
+                    <button class="btn btn-primary">
+
+                        Explore Properties
+
+                    </button>
+
+                    <button class="btn btn-secondary">
+
+                        List Your Property
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= SEARCH ================= -->
+
+        <section class="search-section">
+
+            <div class="container">
+
+                <div class="search-grid">
+
+                    <select id="search-location">
+
+                        <option value="">All Locations</option>
+
+                        <option>Makurdi</option>
+
+                        <option>Gboko</option>
+
+                        <option>Otukpo</option>
+
+                        <option>Katsina-Ala</option>
+
+                    </select>
+
+                    <select id="search-type">
+
+                        <option value="">Property Type</option>
+
+                        <option>Apartment</option>
+
+                        <option>House</option>
+
+                        <option>Land</option>
+
+                        <option>Office</option>
+
+                    </select>
+
+                    <select id="search-bedrooms">
+
+                        <option value="">Bedrooms</option>
+
+                        <option>1</option>
+
+                        <option>2</option>
+
+                        <option>3</option>
+
+                        <option>4+</option>
+
+                    </select>
+
+                    <select id="search-price">
+
+                        <option value="">Maximum Price</option>
+
+                        <option value="150000">₦150,000</option>
+
+                        <option value="300000">₦300,000</option>
+
+                        <option value="600000">₦600,000</option>
+
+                        <option value="1200000">₦1,200,000</option>
+
+                        <option value="3000000">₦3,000,000</option>
+
+                    </select>
+
+                    <button
+                        id="btn-search"
+                        class="btn btn-primary">
+
+                        Search
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= PROPERTY LISTINGS ================= -->
+
+        <section class="properties">
+
+            <div class="container">
+
+                <div class="section-header">
+
+                    <h2>
+
+                        Latest Verified Listings
+
+                    </h2>
+
+                    <span id="listings-count">
+
+                        Showing 0 Properties
+
+                    </span>
+
+                </div>
+
+                <div
+                    id="property-grid"
+                    class="property-grid">
+
+                    <!-- app.js renders properties here -->
+
+                </div>
+
+            </div>
+
+        </section>
+        <!-- ================= WHY CHOOSE US ================= -->
+
+        <section class="why-us">
+
+            <div class="container">
+
+                <div class="section-header">
+
+                    <h2>
+
+                        Why Choose Home in Your Hands?
+
+                    </h2>
+
+                    <p>
+
+                        A safer, smarter and more transparent way to find property in Benue State.
+
+                    </p>
+
+                </div>
+
+                <div class="features-grid">
+
+                    <div class="feature-card">
+
+                        <div class="feature-icon">
+                            ✅
+                        </div>
+
+                        <h3>
+                            Verified Listings
+                        </h3>
+
+                        <p>
+
+                            Every listing passes our verification process before becoming visible to the public.
+
+                        </p>
+
+                    </div>
+
+                    <div class="feature-card">
+
+                        <div class="feature-icon">
+                            🛡️
+                        </div>
+
+                        <h3>
+                            Trusted Agents
+                        </h3>
+
+                        <p>
+
+                            Work directly with verified agents to reduce fraud and improve confidence.
+
+                        </p>
+
+                    </div>
+
+                    <div class="feature-card">
+
+                        <div class="feature-icon">
+                            📍
+                        </div>
+
+                        <h3>
+                            Local Expertise
+                        </h3>
+
+                        <p>
+
+                            Search properties across Makurdi, Gboko, Otukpo and other towns within Benue State.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= FAVORITES ================= -->
+
+        <section
+            id="view-favorites"
+            class="view-section">
+
+            <div class="container">
+
+                <div class="section-header">
+
+                    <h2>
+
+                        Your Favorite Properties
+
+                    </h2>
+
+                    <p>
+
+                        Saved properties appear here.
+
+                    </p>
+
+                </div>
+
+                <div
+                    id="favorites-grid"
+                    class="property-grid">
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= DASHBOARD ================= -->
+
+        <section
+            id="view-dashboard"
+            class="view-section"
+            style="display:none;">
+
+            <div class="container">
+
+                <div class="dashboard-layout">
+
+                    <aside class="dashboard-sidebar">
+
+                        <h3>
+
+                            Dashboard
+
+                        </h3>
+
+                        <ul
+                            class="dashboard-menu"
+                            id="dashboard-menu">
+
+                        </ul>
+
+                    </aside>
+
+                    <div class="dashboard-content">
+
+                        <div
+                            id="dashboard-content">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+    <!-- ================= AUTHENTICATION MODAL ================= -->
+
+    <div class="modal-overlay" id="modal-auth">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h2 id="auth-modal-title">
+
+                    Sign In
+
+                </h2>
+
+                <button
+                    id="btn-close-auth-modal"
+                    class="modal-close-btn">
+
+                    &times;
+
+                </button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <div class="auth-tabs">
+
+                    <button
+                        id="auth-tab-seeker"
+                        class="btn btn-secondary active">
+
+                        Seeker
+
+                    </button>
+
+                    <button
+                        id="auth-tab-agent"
+                        class="btn btn-secondary">
+
+                        Agent
+
+                    </button>
+
+                </div>
+
+                <form id="form-auth">
+
+                    <div class="form-group">
+
+                        <label for="auth-email">
+
+                            Email Address
+
+                        </label>
+
+                        <input
+                            id="auth-email"
+                            type="email"
+                            placeholder="example@email.com"
+                            required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="auth-password">
+
+                            Password
+
+                        </label>
+
+                        <input
+                            id="auth-password"
+                            type="password"
+                            required>
+
+                    </div>
+
+                    <div
+                        id="register-fields"
+                        style="display:none;">
+
+                        <div class="form-group">
+
+                            <label for="auth-name">
+
+                                Full Name
+
+                            </label>
+
+                            <input
+                                id="auth-name"
+                                type="text">
+
+                        </div>
+
+                    </div>
+
+                    <button
+                        id="btn-auth-submit"
+                        class="btn btn-primary"
+                        type="submit">
+
+                        Sign In
+
+                    </button>
+
+                </form>
+
+                <div class="auth-switch">
+
+                    <span id="auth-mode-hint">
+
+                        Don't have an account?
+
+                    </span>
+
+                    <a href="#" id="auth-mode-link">
+
+                        Register
+
+                    </a>
+
+                </div>
+
+            </div>
+
         </div>
-      </div>
+
     </div>
-  </header>
 
-  <!-- Main Container -->
-  <main class="container">
+    <!-- ================= PROPERTY DETAIL MODAL ================= -->
 
-    <!-- Active User Role Indicator (Shown when logged in) -->
-    <div class="role-welcome" id="role-indicator" style="display: none; margin-top: 20px;">
-      <div class="role-info">
-        <span>Logged in as:</span>
-        <span class="role-badge" id="role-indicator-badge">Seeker</span>
-        <span id="role-indicator-text" style="font-weight: 600;">John Doe</span>
-      </div>
-      <div id="role-action-hint" style="font-size: 0.85rem; color: var(--text-secondary);">
-        You can now save favorites or view contact details after agreeing to terms.
-      </div>
+    <div
+        id="modal-property-detail"
+        class="modal-overlay">
+
+        <div class="modal-content detail-modal">
+
+            <div class="modal-header">
+
+                <h2 class="modal-title">
+
+                    Property Details
+
+                </h2>
+
+                <button
+                    class="modal-close-btn"
+                    onclick="closeDetailModal()">
+
+                    &times;
+
+                </button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <img
+                    id="detail-image"
+                    src=""
+                    alt="Property Image">
+
+                <h2 id="detail-title">
+
+                </h2>
+
+                <h3 id="detail-price">
+
+                </h3>
+
+                <p id="detail-location">
+
+                </p>
+
+                <p id="detail-description">
+
+                </p>
+
+                <div
+                    id="detail-features">
+
+                </div>
+
+                <div class="contact-card">
+
+                    <h3>
+
+                        Agent Contact
+
+                    </h3>
+
+                    <button
+                        id="btn-reveal-contact"
+                        class="btn btn-primary">
+
+                        Reveal Contact Details
+
+                    </button>
+
+                    <div
+                        id="contact-info"
+                        style="display:none;">
+
+                        <p>
+
+                            <strong>Phone:</strong>
+
+                            <span id="detail-phone"></span>
+
+                        </p>
+
+                        <p>
+
+                            <strong>Email:</strong>
+
+                            <span id="detail-email"></span>
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+    <!-- ================= TERMS & CONDITIONS MODAL ================= -->
+
+    <div
+        id="modal-agreement"
+        class="modal-overlay">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h2>
+
+                    Terms & Conditions
+
+                </h2>
+
+                <button
+                    id="btn-close-agreement-modal"
+                    class="modal-close-btn">
+
+                    &times;
+
+                </button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <p>
+
+                    Before viewing the agent's contact details, please read and agree to the following:
+
+                </p>
+
+                <div class="agreement-box">
+
+                    <p>
+
+                        <strong>1.</strong>
+                        Do not send money without physically inspecting the property.
+
+                    </p>
+
+                    <p>
+
+                        <strong>2.</strong>
+                        Home in Your Hands is a marketplace and does not own listed properties.
+
+                    </p>
+
+                    <p>
+
+                        <strong>3.</strong>
+                        Report suspicious listings immediately.
+
+                    </p>
+
+                    <p>
+
+                        <strong>4.</strong>
+                        Respect agents and communicate professionally.
+
+                    </p>
+
+                </div>
+
+                <label class="checkbox-container">
+
+                    <input
+                        type="checkbox"
+                        id="checkbox-agree">
+
+                    <span>
+
+                        I have read and agree to the Terms & Conditions.
+
+                    </span>
+
+                </label>
+
+                <div class="modal-actions">
+
+                    <button
+                        id="btn-agreement-cancel"
+                        class="btn btn-secondary">
+
+                        Cancel
+
+                    </button>
+
+                    <button
+                        id="btn-agreement-submit"
+                        class="btn btn-primary"
+                        disabled>
+
+                        Continue
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
     </div>
 
-    <!-- VIEW 1: EXPLORE (Public Search and Browse) -->
-    <section id="view-explore" class="view-section active">
-      <div class="hero">
-        <h1>Find Your Next  Your Benue State</h1>
-        <p>Verified, safe, and premium listings in Makurdi, Gboko, Otukpo, and environs.</p>
-      </div>
+    <!-- ================= FOOTER ================= -->
 
-      <!-- Search & Filter Container -->
-      <div class="search-container">
-        <div class="search-grid">
-          <div class="search-field">
-            <label for="search-location">Location (Benue Towns)</label>
-            <select id="search-location">
-              <option value="">All Locations</option>
-              <option value="Makurdi">Makurdi (Capital)</option>
-              <option value="Gboko">Gboko</option>
-              <option value="Otukpo">Otukpo</option>
-              <option value="Katsina-Ala">Katsina-Ala</option>
-            </select>
-          </div>
-          <div class="search-field">
-            <label for="search-type">Property Type</label>
-            <select id="search-type">
-              <option value="">All Types</option>
-              <option value="Apartment">Apartment</option>
-              <option value="House">House</option>
-              <option value="Land">Land</option>
-              <option value="Office">Office</option>
-            </select>
-          </div>
-          <div class="search-field">
-            <label for="search-maxprice">Max Price (₦ / Year)</label>
-            <select id="search-maxprice">
-              <option value="">Any Price</option>
-              <option value="150000">₦ 150,000</option>
-              <option value="300000">₦ 300,000</option>
-              <option value="600000">₦ 600,000</option>
-              <option value="1200000">₦ 1,200,000</option>
-              <option value="3000000">₦ 3,000,000</option>
-            </select>
-          </div>
-          <div class="search-btn-container">
-            <button class="btn btn-primary" id="btn-search">
-              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px;"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
-              Search
-            </button>
-          </div>
-        </div>
-      </div>
+    <footer class="site-footer">
 
-      <!-- Properties Grid -->
-      <div class="listings-header">
-        <h2>Available Properties</h2>
-        <span id="listings-count" style="color: var(--text-secondary); font-weight: 500;">Showing 0 properties</span>
-      </div>
+        <div class="container">
 
-      <div class="listings-grid" id="explore-grid">
-        <!-- Injected via JavaScript -->
-      </div>
-    </section>
+            <div class="footer-grid">
 
-    <!-- VIEW 2: FAVORITES -->
-    <section id="view-favorites" class="view-section">
-      <div class="hero" style="padding: 40px 0 20px;">
-        <h1>Your Saved Favorites</h1>
-        <p>Keep track of homes and lands you are interested in.</p>
-      </div>
+                <div>
 
-      <div class="listings-grid" id="favorites-grid">
-        <!-- Injected via JavaScript -->
-      </div>
-    </section>
+                    <h3>
 
-    <!-- VIEW 3: DASHBOARD (Unified for Agent and Admin) -->
-    <section id="view-dashboard" class="view-section">
-      <div class="dashboard-layout">
-        
-        <!-- Sidebar Navigation -->
-        <aside class="dashboard-sidebar">
-          <h3 id="dashboard-title">Dashboard</h3>
-          <p id="dashboard-subtitle" style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 20px;"></p>
-          <ul class="dashboard-menu" id="dashboard-menu">
-            <!-- Tabs dynamically rendered or toggled -->
-          </ul>
-        </aside>
+                        Home in Your Hands
 
-        <!-- Main Panel Content -->
-        <div class="dashboard-main-content">
-          
-          <!-- Agent View: Add Property Form -->
-          <div id="panel-agent-add" class="dashboard-panel">
-            <h2>Add New Property Listing</h2>
-            <p style="color: var(--text-secondary); margin-bottom: 24px;">Submit details for verification. Listings go live after admin approval.</p>
-            
-            <form id="form-add-property">
-              <div class="form-group">
-                <label for="prop-title">Listing Title</label>
-                <input type="text" id="prop-title" placeholder="e.g. Modern 3 Bedroom Flat at High-Level" required>
-              </div>
+                    </h3>
 
-              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
-                <div class="form-group">
-                  <label for="prop-price">Price (₦ per year / total)</label>
-                  <input type="number" id="prop-price" placeholder="e.g. 450000" required>
+                    <p>
+
+                        Connecting people with verified homes across Benue State.
+
+                    </p>
+
                 </div>
-                <div class="form-group">
-                  <label for="prop-type">Property Type</label>
-                  <select id="prop-type" required>
-                    <option value="Apartment">Apartment</option>
-                    <option value="House">House</option>
-                    <option value="Land">Land</option>
-                    <option value="Office">Office</option>
-                  </select>
+
+                <div>
+
+                    <h4>
+
+                        Quick Links
+
+                    </h4>
+
+                    <ul>
+
+                        <li>
+                            <a href="#">
+                                Explore
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Favorites
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Dashboard
+                            </a>
+                        </li>
+
+                    </ul>
+
                 </div>
-              </div>
 
-              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
-                <div class="form-group">
-                  <label for="prop-town">Town</label>
-                  <select id="prop-town" required>
-                    <option value="Makurdi">Makurdi</option>
-                    <option value="Gboko">Gboko</option>
-                    <option value="Otukpo">Otukpo</option>
-                    <option value="Katsina-Ala">Katsina-Ala</option>
-                  </select>
+                <div>
+
+                    <h4>
+
+                        Support
+
+                    </h4>
+
+                    <ul>
+
+                        <li>
+                            <a href="#">
+                                Privacy Policy
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Terms of Service
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Contact Us
+                            </a>
+                        </li>
+
+                    </ul>
+
                 </div>
-                <div class="form-group">
-                  <label for="prop-area">Specific Area / Street Address</label>
-                  <input type="text" id="prop-area" placeholder="e.g. Judges Quarters, Wurukum" required>
-                </div>
-              </div>
 
-              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
-                <div class="form-group">
-                  <label for="prop-bedrooms">Bedrooms (0 for Land/Office)</label>
-                  <input type="number" id="prop-bedrooms" value="0" min="0">
-                </div>
-                <div class="form-group">
-                  <label for="prop-bathrooms">Bathrooms (0 for Land/Office)</label>
-                  <input type="number" id="prop-bathrooms" value="0" min="0">
-                </div>
-              </div>
-
-              <div class="form-group">
-                <label for="prop-image">Mock Image Preset</label>
-                <select id="prop-image">
-                  <option value="https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=800&q=80">Preset 1: Suburban House</option>
-                  <option value="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=800&q=80">Preset 2: Luxury Villa</option>
-                  <option value="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80">Preset 3: Modern Apartment Interior</option>
-                  <option value="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80">Preset 4: Vacant Land/Plot</option>
-                </select>
-              </div>
-
-              <div class="form-group">
-                <label for="prop-video">YouTube Video Tour Link (Optional, Simulated)</label>
-                <input type="url" id="prop-video" placeholder="e.g. https://www.youtube.com/watch?v=dQw4w9WgXcQ">
-              </div>
-
-              <div class="form-group">
-                <label for="prop-description">Detailed Description</label>
-                <textarea id="prop-description" rows="5" placeholder="Describe water supply, security, power grid connectivity, road network..." required></textarea>
-              </div>
-
-              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
-                <div class="form-group">
-                  <label for="prop-phone">Agent Contact Phone</label>
-                  <input type="tel" id="prop-phone" placeholder="e.g. 08012345678" required>
-                </div>
-                <div class="form-group">
-                  <label for="prop-email">Agent Contact Email</label>
-                  <input type="email" id="prop-email" placeholder="e.g. agent@example.com" required>
-                </div>
-              </div>
-
-              <button type="submit" class="btn btn-primary" style="margin-top: 10px;">Submit for Verification</button>
-            </form>
-          </div>
-
-          <!-- Agent View: Manage Listings -->
-          <div id="panel-agent-manage" class="dashboard-panel" style="display: none;">
-            <h2>Manage Your Property Listings</h2>
-            <p style="color: var(--text-secondary); margin-bottom: 24px;">Check verification statuses and toggle availability flags.</p>
-            
-            <div class="table-container">
-              <table>
-                <thead>
-                  <tr>
-                    <th>Property</th>
-                    <th>Price</th>
-                    <th>Verification</th>
-                    <th>Availability</th>
-                    <th>Actions</th>
-                  </tr>
-                </thead>
-                <tbody id="agent-listings-table-body">
-                  <!-- Injected via JavaScript -->
-                </tbody>
-              </table>
             </div>
-          </div>
 
-          <!-- Admin View: Moderate Listings -->
-          <div id="panel-admin-moderate" class="dashboard-panel" style="display: none;">
-            <h2>Verify Property Listings</h2>
-            <p style="color: var(--text-secondary); margin-bottom: 24px;">Review pending listings for safety and rule adherence.</p>
-            
-            <div class="table-container">
-              <table>
-                <thead>
-                  <tr>
-                    <th>Agent</th>
-                    <th>Property</th>
-                    <th>Price</th>
-                    <th>Status</th>
-                    <th>Availability</th>
-                    <th>Actions</th>
-                  </tr>
-                </thead>
-                <tbody id="admin-listings-table-body">
-                  <!-- Injected via JavaScript -->
-                </tbody>
-              </table>
-            </div>
-          </div>
+            <div class="footer-bottom">
 
-          <!-- Admin View: Manage Agents -->
-          <div id="panel-admin-agents" class="dashboard-panel" style="display: none;">
-            <h2>Manage Platform Agents</h2>
-            <p style="color: var(--text-secondary); margin-bottom: 24px;">Warn or Ban agents failing policy guidelines.</p>
-            
-            <div class="table-container">
-              <table>
-                <thead>
-                  <tr>
-                    <th>Agent Name</th>
-                    <th>Email</th>
-                    <th>Status</th>
-                    <th>Active Posts</th>
-                    <th>Actions</th>
-                  </tr>
-                </thead>
-                <tbody id="admin-agents-table-body">
-                  <!-- Injected via JavaScript -->
-                </tbody>
-              </table>
+                <p>
+
+                    © 2026 Home in Your Hands. All rights reserved.
+
+                </p>
+
             </div>
-          </div>
 
         </div>
 
-      </div>
-    </section>
+    </footer>
 
-  </main>
+    <!-- ================= JAVASCRIPT ================= -->
 
-  <!-- ================= MODALS ================= -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-  <!-- AUTHENTICATION MODAL -->
-  <div class="modal-overlay" id="modal-auth">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h2 id="auth-modal-title">Sign In</h2>
-        <button class="modal-close-btn" id="btn-close-auth-modal">&times;</button>
-      </div>
-      <div class="modal-body">
-        
-        <!-- Toggle login vs register / seeker vs agent tabs -->
-        <div style="display: flex; gap: 8px; margin-bottom: 20px; border-bottom: 1px solid var(--border-color); padding-bottom: 12px;">
-          <button class="btn btn-secondary active" id="auth-tab-seeker" style="flex: 1;">Seeker</button>
-          <button class="btn btn-secondary" id="auth-tab-agent" style="flex: 1;">Agent</button>
-        </div>
 
-        <form id="form-auth">
-          <div class="form-group">
-            <label for="auth-email">Email Address</label>
-            <input type="email" id="auth-email" placeholder="e.g. user@gmail.com" required>
-          </div>
-          
-          <div class="form-group">
-            <label for="auth-password">Password</label>
-            <input type="password" id="auth-password" placeholder="••••••••" required>
-          </div>
+    <script src="app.js"></script>
 
-          <!-- Register Mode Fields (Only shown during registration) -->
-          <div id="register-fields" style="display: none;">
-            <div class="form-group">
-              <label for="auth-name">Full Name</label>
-              <input type="text" id="auth-name" placeholder="e.g. Terlumun Orji">
-            </div>
-          </div>
-
-          <button type="submit" class="btn btn-primary" id="btn-auth-submit" style="width: 100%; margin-top: 10px; justify-content: center;">Sign In</button>
-        </form>
-
-        <div style="margin-top: 16px; text-align: center; font-size: 0.9rem;">
-          <span id="auth-mode-hint">Don't have an account?</span>
-          <a href="#" id="auth-mode-link" style="color: var(--primary-blue-light); font-weight: 600; text-decoration: none; margin-left: 4px;">Sign Up</a>
-        </div>
-
-        <!-- Admin Fast Login Option -->
-        <div style="margin-top: 24px; padding-top: 16px; border-top: 1px dashed var(--border-color); text-align: center;">
-          <span style="font-size: 0.8rem; color: var(--text-secondary);">Testing Admin Panel?</span>
-          <button class="btn btn-secondary" id="btn-admin-bypass" style="margin-top: 8px; font-size: 0.8rem; padding: 6px 12px; width: 100%; justify-content: center;">
-            Bypass & Login as Admin
-          </button>
-        </div>
-
-      </div>
-    </div>
-  </div>
-
-  <!-- PROPERTY DETAIL MODAL -->
-  <div class="modal-overlay" id="modal-detail">
-    <div class="modal-content detail-modal">
-      <div class="modal-header">
-        <h2 id="detail-title">Property Title</h2>
-        <button class="modal-close-btn" id="btn-close-detail-modal">&times;</button>
-      </div>
-      <div class="modal-body">
-        
-        <div class="detail-gallery" id="detail-gallery-container">
-          <!-- Injected image or video embed -->
-        </div>
-
-        <div class="detail-info-grid">
-          
-          <div class="detail-description">
-            <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 12px;" id="detail-badges">
-              <!-- Dynamically injected Available/Taken and Status Badges -->
-            </div>
-            
-            <h3 id="detail-modal-price" style="font-size: 1.8rem; color: var(--primary-blue-light); margin-bottom: 16px;">₦ 0</h3>
-            
-            <div class="card-location" id="detail-modal-location" style="margin-bottom: 20px;">
-              <!-- Location here -->
-            </div>
-
-            <div class="card-features" id="detail-modal-features" style="border: 1px solid var(--border-color); padding: 12px; border-radius: var(--border-radius-sm); margin-bottom: 20px;">
-              <!-- Features here -->
-            </div>
-
-            <h3>Description</h3>
-            <p id="detail-modal-desc">Detailed listing descriptions will appear here...</p>
-          </div>
-
-          <div class="detail-contact-card">
-            <h3>Agent Contact</h3>
-            <p style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 16px;">
-              Reveal contact credentials to proceed with discussions.
-            </p>
-
-            <div class="reveal-btn-container" id="reveal-button-wrap">
-              <button class="btn btn-primary" id="btn-reveal-contact" style="width: 100%; justify-content: center;">
-                Reveal Contact Details
-              </button>
-            </div>
-
-            <!-- Shown after terms agreement -->
-            <div class="contact-info-block" id="contact-info-block">
-              <div class="contact-row">
-                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--primary-blue-light);"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                <span id="revealed-phone">08012345678</span>
-              </div>
-              <div class="contact-row">
-                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--primary-blue-light);"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-                <span id="revealed-email">agent@domain.com</span>
-              </div>
-              <p style="font-size: 0.75rem; color: var(--secondary-green); font-weight: 600; margin-top: 8px;">
-                ✓ Verified Agent Contact
-              </p>
-            </div>
-
-          </div>
-
-        </div>
-
-      </div>
-    </div>
-  </div>
-
-  <!-- AGREEMENT POPUP MODAL (Hidden behind reveal contact) -->
-  <div class="modal-overlay" id="modal-agreement" style="z-index: 1100;">
-    <div class="modal-content" style="max-width: 450px;">
-      <div class="modal-header">
-        <h2>Terms of Service Agreement</h2>
-        <button class="modal-close-btn" id="btn-close-agreement-modal">&times;</button>
-      </div>
-      <div class="modal-body agreement-card">
-        <p style="margin-bottom: 16px; font-weight: 500;">
-          To view Agent contact details, please read and agree to the platform safety guidelines:
-        </p>
-        
-        <div class="agreement-box">
-          <strong>1. Platforms Protection</strong><br>
-          Seekers agree not to bypass Home in Your Hands by negotiating deals outside of the platform's standard process or attempting to cheat agents.<br><br>
-          <strong>2. Verify Listings Carefully</strong><br>
-          Ensure you verify properties physically before sending any payment to an agent. Do not pay for inspection fees or deposits unless physically confirmed.<br><br>
-          <strong>3. Direct Communication</strong><br>
-          We provide contact numbers to simplify the search. All bookings or rent payments should follow safe and legal tenancy agreements.
-        </div>
-
-        <label class="checkbox-container">
-          <input type="checkbox" id="checkbox-agree">
-          <span>I agree to the platform guidelines & terms</span>
-        </label>
-
-        <div style="display: flex; gap: 12px;">
-          <button class="btn btn-secondary" style="flex: 1;" id="btn-agreement-cancel">Cancel</button>
-          <button class="btn btn-primary" style="flex: 1;" id="btn-agreement-submit" disabled>Reveal Contact</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Main JavaScript File -->
-  <script src="app.js"></script>
 </body>
+
 </html>
