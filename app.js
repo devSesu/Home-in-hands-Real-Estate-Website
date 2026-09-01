@@ -280,55 +280,55 @@ function createPropertyCard(property) {
     return `
         <article class="property-card">
 
-            <div class="property-image">
+            <div class="card-image-container">
 
                 <img
                     src="${image}"
-                    alt="${property.title}"
+                    alt="${property.title || "Property"}"
                     loading="lazy"
                     onerror="this.src=window.SAFE_IMAGE_FALLBACK"
                 >
 
             </div>
 
-            <div class="property-content">
+            <div class="card-content">
 
-                <span class="property-type">
-                    ${property.property_type || "Property"}
+                <span class="card-badge badge-available">
+                    ${property.status || "Available"}
                 </span>
 
-                <h3 class="property-title">
+                <p class="property-type">
+                    ${property.property_type || "Property"}
+                </p>
+
+                <h3 class="card-title">
                     ${property.title || "Untitled Property"}
                 </h3>
 
-                <p class="property-price">
-                    ${formatPrice(property.price)}
+                <p class="card-price">
+                    &#8358;${Number(property.price || 0).toLocaleString()}
                 </p>
 
-                <p class="property-location">
-                    📍 ${property.location || ""}
+                <p class="card-location">
+                    &#128205;
+                    ${property.location || ""}
                     ${property.city ? ", " + property.city : ""}
                 </p>
 
-                <p class="property-bedrooms">
-                    🛏 ${property.bedrooms || 0} Bedroom(s)
-                </p>
+                <div class="card-features">
 
-                <p class="property-status">
-                    ${property.status || ""}
-                </p>
+                    <span>
+                        &#128715;
+                        ${property.bedrooms || 0} Bedroom(s)
+                    </span>
 
-                <p class="property-description">
-                    ${property.description || ""}
-                </p>
+                </div>
 
             </div>
 
         </article>
     `;
-
 }
-
 function renderProperties() {
 
     const grid =

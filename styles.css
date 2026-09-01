@@ -328,11 +328,11 @@ header {
 
 .listings-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(320px, 380px));
   gap: 32px;
   margin-bottom: 60px;
+  justify-content: start;
 }
-
 .property-card {
   background: var(--bg-card);
   border-radius: var(--border-radius-md);
